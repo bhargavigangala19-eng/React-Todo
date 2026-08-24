@@ -1,4 +1,4 @@
-function Profile({ tasks, onClose }) {
+export function Profile({ tasks, onClose }) {
 
     return (
         <div className="profile-overlay">

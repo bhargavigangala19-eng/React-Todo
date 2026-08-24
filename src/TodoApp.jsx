@@ -1,10 +1,10 @@
 import { useState } from "react";
 
-import Todo from "./Todo";
-import InProgress from "./InProgress";
+import Todo from "./todo";
+import InProgress from "./inprogress";
 import Review from "./Review";
-import Completed from "./Completed";
-import Profile from "./Profile";
+import Completed from "./completed";
+import Profile from "./profile";
 
 function TodoApp() {
 
